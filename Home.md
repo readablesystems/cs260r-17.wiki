@@ -20,3 +20,6 @@
     * But any user can search for papers with particular decisions: `decision:yes` or `NOT decision:no`
     * Search should return just visible results; requires that policy be applied at the right places
     * Advanced: Support database optimization—`select paperId from Paper where decision>0`—while restricting visibility
+* Prove facts about commit protocols in an in-memory database
+    * Optimistic concurrency control
+    * Read/write locking
