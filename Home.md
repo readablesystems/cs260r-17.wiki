@@ -19,7 +19,7 @@
     * Example: Decision (yes/no) is visible to (1) authors + all PC members, or (2) all PC members, or (3) only non-conflicted PC members, depending on settings
     * But any user can search for papers with particular decisions: `decision:yes` or `NOT decision:no`
     * Search should return just visible results; requires that policy be applied at the right places
-    * Advanced: Support database optimization—`select paperId from Paper where decision>0`—while restricting visibility
+    * Advanced: Support database optimization—`select paperId from Paper where decision>0` for `decision:yes` is safe, `select paperId from Paper where not (decision<0)` for `NOT decision:no` is not safe
 * Prove facts about commit protocols in an in-memory database
     * Optimistic concurrency control
     * Read/write locking
